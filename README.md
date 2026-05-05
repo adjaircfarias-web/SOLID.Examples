@@ -26,7 +26,7 @@ Cada classe deve ser responsável por apenas uma parte do comportamento do siste
 
 O comportamento de uma classe deve poder ser estendido sem que seja necessário alterar seu código-fonte original. Isso geralmente é alcançado por meio de abstrações (interfaces e classes abstratas).
 
-📂 `SOLID.Examples/OCP` *(em breve)*
+📂 [`SOLID.Examples/OCP`](./SOLID.Examples/OCP)
 
 ---
 
@@ -65,7 +65,7 @@ Dependências concretas devem ser invertidas para depender de abstrações. Isso
 ```
 SOLID.Examples/
 ├── SRP/    # Single Responsibility Principle
-├── OCP/    # Open/Closed Principle          (em breve)
+├── OCP/    # Open/Closed Principle
 ├── LSP/    # Liskov Substitution Principle  (em breve)
 ├── ISP/    # Interface Segregation Principle (em breve)
 └── DIP/    # Dependency Inversion Principle (em breve)
