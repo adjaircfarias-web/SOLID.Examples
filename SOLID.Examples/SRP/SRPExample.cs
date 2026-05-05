@@ -32,10 +32,12 @@ public class PixWrongExample
 public class PixCorrectExample
 {
     private readonly IEmailNotificationService _emailNotificationService;
+    private readonly IQrCodeService _qrCodeService;
 
-    public PixCorrectExample(IEmailNotificationService emailNotificationService)
+    public PixCorrectExample(IEmailNotificationService emailNotificationService, IQrCodeService qrCodeService)
     {
         _emailNotificationService = emailNotificationService;
+        _qrCodeService = qrCodeService;
     }
 
     public void Send()
@@ -44,7 +46,7 @@ public class PixCorrectExample
     }
     public void GenerateQRCode()
     {
-        //Implementação da geração de QR Code
+        _qrCodeService.GenerateQRCode();
     }
 
     public void SendEmailNotification()
@@ -58,5 +60,12 @@ public class PixCorrectExample
 public interface IEmailNotificationService
 {
     void SendEmailNotification();
+}
+#endregion
+
+#region QrCodeService   
+public interface IQrCodeService
+{
+    void GenerateQRCode();
 }
 #endregion
