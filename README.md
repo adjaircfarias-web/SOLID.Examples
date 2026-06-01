@@ -36,7 +36,7 @@ O comportamento de uma classe deve poder ser estendido sem que seja necessário 
 
 Uma classe derivada deve ser substituível por sua classe base. Violações desse princípio indicam que a hierarquia de herança foi mal projetada.
 
-📂 `SOLID.Examples/LSP` *(em breve)*
+📂 [`SOLID.Examples/LSP`](./SOLID.Examples/LSP)
 
 ---
 
@@ -66,7 +66,7 @@ Dependências concretas devem ser invertidas para depender de abstrações. Isso
 SOLID.Examples/
 ├── SRP/    # Single Responsibility Principle
 ├── OCP/    # Open/Closed Principle
-├── LSP/    # Liskov Substitution Principle  (em breve)
+├── LSP/    # Liskov Substitution Principle
 ├── ISP/    # Interface Segregation Principle (em breve)
 └── DIP/    # Dependency Inversion Principle (em breve)
 ```
